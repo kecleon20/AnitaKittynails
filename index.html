@@ -4,13 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Anita Kittynails | Home Studio en Colón, Entre Ríos</title>
-  <meta name="description" content="Semipermanente, Kapping y Softgel en Colón, Entre Ríos. Diseño a tu medida, bioseguridad y atención personalizada en un Home Studio pensado para vos." />
+  <meta name="description" content="Semipermanente, Kapping y Softgel en Colón, Entre Ríos. Diseño a tu medida, certificación en Bioseguridad y Anatomía, y atención 1 a 1 en un Home Studio pensado para vos." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://thiagochevallet.github.io/anita-kittynails/" />
 
   <!-- Open Graph para compartir en WhatsApp e Instagram -->
   <meta property="og:title" content="Anita Kittynails | Home Studio en Colón" />
-  <meta property="og:description" content="Semipermanente • Kapping • Softgel. Reservá tu turno en Colón, Entre Ríos." />
-  <meta property="og:image" content="assets/logo-anita.png" />
+  <meta property="og:description" content="Semipermanente • Kapping • Softgel. Bioseguridad certificada y diseños a medida en Colón, Entre Ríos." />
+  <meta property="og:url" content="https://thiagochevallet.github.io/anita-kittynails/" />
+  <meta property="og:image" content="https://thiagochevallet.github.io/anita-kittynails/assets/logo-anita.png" />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/logo-anita.png" />
@@ -21,7 +25,33 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 
   <!-- Hoja de estilos principal -->
- <link rel="stylesheet" href="anita.css?v=2" />
+  <link rel="stylesheet" href="anita.css?v=3" />
+
+  <!-- Datos Estructurados SEO Local (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NailSalon",
+    "name": "Anita Kittynails",
+    "description": "Home Studio de manicuría en Colón, Entre Ríos. Especializado en Semipermanente, Kapping y Softgel con certificación en Bioseguridad y Anatomía para Manicuristas.",
+    "url": "https://thiagochevallet.github.io/anita-kittynails/",
+    "image": "https://thiagochevallet.github.io/anita-kittynails/assets/logo-anita.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Colón",
+      "addressRegion": "Entre Ríos",
+      "addressCountry": "AR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/anita_kittynails/"
+    ],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Esmaltado Semipermanente" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kapping" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Softgel" } }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -72,7 +102,6 @@
         </div>
 
         <div class="hero-image">
-          <!-- Guardá la foto que pasaste como assets/unas-kitty.jpg -->
           <img src="assets/unas-kitty.jpg" alt="Diseño Softgel bicolor rosa y celeste con Hello Kitty en 3D por Anita Kittynails" />
           <span class="img-badge">Último diseño · @anita_kittynails</span>
         </div>
@@ -99,9 +128,8 @@
           </div>
           <div class="feature">
             <span class="icon">✓</span>
-            <h3>Seguridad e Higiene</h3>
-            <!-- PLACEHOLDER PARA EL TÍTULO EXACTO DE ELLA -->
-            <p>Protocolos estrictos de desinfección y esterilización en cada turno, respaldados por formación profesional en Seguridad e Higiene.</p>
+            <h3>Bioseguridad y Anatomía</h3>
+            <p>Cuidado responsable de tu uña natural y protocolos estrictos de desinfección, respaldados por certificación profesional (<em>Academia de Manicura by Veronica Burel</em>).</p>
           </div>
         </div>
       </div>
@@ -155,40 +183,38 @@
       </div>
     </section>
 
-<!-- GALERÍA / TRABAJOS -->
-<section id="trabajos" class="gallery">
-  <div class="container">
-    <div class="gallery-header">
-      <div>
-        <span class="eyebrow">03 / Portfolio</span>
-        <h2>Últimos diseños.</h2>
-      </div>
-      <a href="https://www.instagram.com/anita_kittynails/" target="_blank" rel="noopener noreferrer" class="link-wa">
-        Ver más en @anita_kittynails ↗
-      </a>
-    </div>
+    <!-- GALERÍA / TRABAJOS (Con Skeleton Loaders) -->
+    <section id="trabajos" class="gallery">
+      <div class="container">
+        <div class="gallery-header">
+          <div>
+            <span class="eyebrow">03 / Portfolio</span>
+            <h2>Últimos diseños.</h2>
+          </div>
+          <a href="https://www.instagram.com/anita_kittynails/" target="_blank" rel="noopener noreferrer" class="link-wa">
+            Ver más en @anita_kittynails ↗
+          </a>
+        </div>
 
-    <div class="gallery-grid">
-      <!-- El diseño de Hello Kitty en 3D que ya tenías -->
-      <div class="gallery-item" data-caption="Softgel bicolor rosa y celeste con apliques Hello Kitty 3D">
-        <img src="assets/unas-kitty.jpg" alt="Diseño Hello Kitty bicolor con lunares y estrellas" loading="lazy" />
-      </div>
+        <div class="gallery-grid">
+          <div class="gallery-item is-loading" data-caption="Softgel bicolor rosa y celeste con apliques Hello Kitty 3D">
+            <img src="assets/unas-kitty.jpg" alt="Diseño Hello Kitty bicolor con lunares y estrellas" loading="lazy" />
+          </div>
 
-      <!-- El nuevo diseño de semipermanente natural para clientas mayores -->
-      <div class="gallery-item" data-caption="Semipermanente natural y delicado">
-        <img src="assets/semi-natural.jpg" alt="Manos cuidadas con esmaltado semipermanente rosa translúcido y brillo delicado" loading="lazy" />
-      </div>
+          <div class="gallery-item is-loading" data-caption="Semipermanente natural y delicado">
+            <img src="assets/semi-natural.jpg" alt="Manos cuidadas con esmaltado semipermanente rosa translúcido y brillo delicado" loading="lazy" />
+          </div>
 
-      <!-- Mantengo las demás para que las reemplaces con más fotos suyas -->
-      <div class="gallery-item" data-caption="Kapping con detalle minimalista">
-        <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=600&auto=format&fit=crop" alt="Diseño Kapping con nail art" loading="lazy" />
+          <!-- Placeholders para reemplazar luego por más fotos reales -->
+          <div class="gallery-item is-loading" data-caption="Kapping con detalle minimalista">
+            <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=600&auto=format&fit=crop" alt="Diseño Kapping con nail art" loading="lazy" />
+          </div>
+          <div class="gallery-item is-loading" data-caption="Extensiones Softgel almendradas">
+            <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?q=80&w=600&auto=format&fit=crop" alt="Extensiones Softgel" loading="lazy" />
+          </div>
+        </div>
       </div>
-      <div class="gallery-item" data-caption="Extensiones Softgel almendradas">
-        <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?q=80&w=600&auto=format&fit=crop" alt="Extensiones Softgel" loading="lazy" />
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
     <!-- SOBRE MI -->
     <section id="sobre-mi" class="about">
@@ -202,8 +228,14 @@
           <span class="eyebrow">04 / Sobre mí</span>
           <h2>Hola, soy Anita. Qué lindo tenerte acá.</h2>
           <p><strong>Anita Kittynails</strong> nació de las ganas de crear un espacio propio en Colón donde hacerte las uñas sea sinónimo de relajarte, cuidarte y salir renovada.</p>
-          <p>En mi Home Studio cada turno tiene su tiempo dedicado: escucho lo que te gusta, trabajamos bajo estrictas normas de higiene y cuidado de tus uñas, y buscamos juntas ese detalle que te haga mirar las manos todo el día.</p>
-          <p><strong>Cercanía. Higiene. Un momento para vos.</strong></p>
+          <p>En mi Home Studio cada turno tiene su tiempo dedicado: escucho lo que te gusta, trabajamos aplicando conocimientos certificados en <strong>Bioseguridad y Anatomía para Manicuristas</strong> para proteger la salud de tus uñas, y buscamos juntas ese detalle que te haga mirar las manos todo el día.</p>
+          <div class="cert-badge">
+            <span>✓</span>
+            <div>
+              <strong>Formación certificada en Bioseguridad y Anatomía</strong>
+              <small>Academia de Manicura by Veronica Burel · Cert. 1HPYD8-CE001182</small>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -304,6 +336,10 @@
             <p>El <strong>Semipermanente</strong> da color y brillo sobre tu uña natural; el <strong>Kapping</strong> agrega una capa resistente para proteger tu largo natural sin que se quiebre; y el <strong>Softgel</strong> permite alargar la uña con tips livianos y naturales.</p>
           </details>
           <details class="faq-item">
+            <summary>¿Qué cuidados de higiene se aplican en el estudio?</summary>
+            <p>Todas las herramientas pasan por limpieza y esterilización rigurosa entre clienta y clienta, además de utilizar descartables individuales y técnicas seguras basadas en anatomía ungueal.</p>
+          </details>
+          <details class="faq-item">
             <summary>¿Puedo llevar una foto de inspiración?</summary>
             <p>¡Obvio! Mandame la imagen antes del turno así vemos colores, materiales disponibles y te paso el valor exacto.</p>
           </details>
@@ -357,26 +393,55 @@
     <p id="lightboxCaption"></p>
   </div>
 
-  <!-- SCRIPT INTERACTIVO -->
+  <!-- LIBRERÍA ANIME.JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+
+  <!-- SCRIPT PRINCIPAL -->
   <script>
     // REEMPLAZAR POR EL NÚMERO REAL DE WHATSAPP (SIN + NI ESPACIOS)
     const WHATSAPP_NUMBER = "5493447123456";
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+    // -----------------------------------------------------------------------
+    // 1. SKELETON LOADERS EN GALERÍA
+    // -----------------------------------------------------------------------
+    document.querySelectorAll(".gallery-item").forEach((item) => {
+      const img = item.querySelector("img");
+      const finishLoading = () => item.classList.remove("is-loading");
+
+      if (img.complete) {
+        finishLoading();
+      } else {
+        img.addEventListener("load", finishLoading);
+        img.addEventListener("error", finishLoading);
+      }
+    });
+
+    // -----------------------------------------------------------------------
+    // 2. FORMULARIO DE TURNOS Y CONSULTAS
+    // -----------------------------------------------------------------------
     const bookingForm = document.getElementById("bookingForm");
     const copyMsgBtn = document.getElementById("copyMsgBtn");
     const copyFeedback = document.getElementById("copyFeedback");
     const serviceSelect = document.getElementById("serviceType");
 
-    // Preseleccionar servicio desde las tarjetas
     document.querySelectorAll(".select-service-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const chosenService = btn.getAttribute("data-service");
         serviceSelect.value = chosenService;
         document.getElementById("reservar").scrollIntoView({ behavior: "smooth" });
+
+        if (!prefersReducedMotion && typeof anime !== "undefined") {
+          anime({
+            targets: "#serviceType",
+            scale: [1, 1.03, 1],
+            duration: 500,
+            easing: "easeInOutQuad"
+          });
+        }
       });
     });
 
-    // Construir mensaje personalizado
     function buildMessage() {
       const name = document.getElementById("clientName").value.trim() || "Hola";
       const service = serviceSelect.value;
@@ -396,7 +461,6 @@
       return msg;
     }
 
-    // Enviar directo a WhatsApp
     bookingForm.addEventListener("submit", (e) => {
       e.preventDefault();
       const message = buildMessage();
@@ -404,7 +468,6 @@
       window.open(waUrl, "_blank", "noopener,noreferrer");
     });
 
-    // Copiar mensaje para pegar en Instagram DM
     copyMsgBtn.addEventListener("click", async () => {
       if (!document.getElementById("clientName").value.trim()) {
         document.getElementById("clientName").focus();
@@ -420,28 +483,103 @@
       }
     });
 
-    // Lightbox de galería
+    // -----------------------------------------------------------------------
+    // 3. LIGHTBOX DE GALERÍA (Con soporte de teclado)
+    // -----------------------------------------------------------------------
     const lightbox = document.getElementById("lightbox");
     const lightboxImg = document.getElementById("lightboxImg");
     const lightboxCaption = document.getElementById("lightboxCaption");
+    const galleryItems = Array.from(document.querySelectorAll(".gallery-item"));
+    let currentIndex = 0;
 
-    document.querySelectorAll(".gallery-item").forEach((item) => {
-      item.addEventListener("click", () => {
-        const img = item.querySelector("img");
-        lightboxImg.src = img.src;
-        lightboxImg.alt = img.alt;
-        lightboxCaption.textContent = item.getAttribute("data-caption") || "";
-        lightbox.classList.add("active");
-        lightbox.setAttribute("aria-hidden", "false");
-      });
+    function openLightbox(index) {
+      currentIndex = index;
+      const item = galleryItems[currentIndex];
+      const img = item.querySelector("img");
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightboxCaption.textContent = item.getAttribute("data-caption") || "";
+      lightbox.classList.add("active");
+      lightbox.setAttribute("aria-hidden", "false");
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove("active");
+      lightbox.setAttribute("aria-hidden", "true");
+    }
+
+    galleryItems.forEach((item, index) => {
+      item.addEventListener("click", () => openLightbox(index));
     });
 
     lightbox.addEventListener("click", (e) => {
-      if (e.target !== lightboxImg) {
-        lightbox.classList.remove("active");
-        lightbox.setAttribute("aria-hidden", "true");
-      }
+      if (e.target !== lightboxImg) closeLightbox();
     });
+
+    document.addEventListener("keydown", (e) => {
+      if (!lightbox.classList.contains("active")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowRight") openLightbox((currentIndex + 1) % galleryItems.length);
+      if (e.key === "ArrowLeft") openLightbox((currentIndex - 1 + galleryItems.length) % galleryItems.length);
+    });
+
+    // -----------------------------------------------------------------------
+    // 4. ANIMACIONES CON ANIME.JS
+    // -----------------------------------------------------------------------
+    if (!prefersReducedMotion && typeof anime !== "undefined") {
+      anime.timeline({ easing: "easeOutExpo", duration: 850 })
+        .add({
+          targets: ".hero-text .eyebrow, .hero-text h1, .hero-text p, .hero-cta, .hero-text .subtext",
+          translateY: [24, 0],
+          opacity: [0, 1],
+          delay: anime.stagger(90)
+        })
+        .add({
+          targets: ".hero-image",
+          scale: [0.96, 1],
+          opacity: [0, 1],
+          duration: 900
+        }, "-=650");
+
+      anime({
+        targets: ".quote-box span",
+        scale: [1, 1.18, 1],
+        rotate: [0, 8, -8, 0],
+        duration: 3800,
+        easing: "easeInOutSine",
+        loop: true
+      });
+
+      const animateOnScroll = (selector, groupSelector) => {
+        const container = document.querySelector(groupSelector);
+        if (!container) return;
+
+        const items = container.querySelectorAll(selector);
+        items.forEach((el) => (el.style.opacity = "0"));
+
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              anime({
+                targets: items,
+                translateY: [28, 0],
+                opacity: [0, 1],
+                easing: "easeOutCubic",
+                duration: 700,
+                delay: anime.stagger(110)
+              });
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+
+        observer.observe(container);
+      };
+
+      animateOnScroll(".feature", ".features-grid");
+      animateOnScroll(".service-card", ".services-grid");
+      animateOnScroll(".gallery-item", ".gallery-grid");
+    }
   </script>
 
 </body>

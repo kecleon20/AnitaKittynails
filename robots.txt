@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thiagochevallet.github.io/anita-kittynails/sitemap.xml

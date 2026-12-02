@@ -433,7 +433,7 @@ p {
   font-size: 0.92rem;
 }
 
-/* GALERÍA */
+/* GALERÍA + SKELETON LOADERS */
 .gallery {
   padding: 100px 0;
   background: var(--white);
@@ -454,6 +454,7 @@ p {
 }
 
 .gallery-item {
+  position: relative;
   border-radius: var(--radius-md);
   overflow: hidden;
   aspect-ratio: 1 / 1;
@@ -462,18 +463,34 @@ p {
   cursor: zoom-in;
 }
 
+.gallery-item.is-loading {
+  background: linear-gradient(90deg, var(--bg-pink) 25%, #F8DCE6 50%, var(--bg-pink) 75%);
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.4s infinite linear;
+}
+
 .gallery-item img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.4s ease;
+  opacity: 1;
+  transition: transform 0.4s ease, opacity 0.45s ease;
+}
+
+.gallery-item.is-loading img {
+  opacity: 0;
 }
 
 .gallery-item:hover img {
   transform: scale(1.05);
 }
 
-/* SOBRE MÍ */
+@keyframes skeletonShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* SOBRE MÍ + CERTIFICADO */
 .about {
   padding: 100px 0;
   background-color: var(--bg-pink-soft);
@@ -495,6 +512,7 @@ p {
 }
 
 .quote-box span {
+  display: inline-block;
   color: var(--color-primary);
   font-size: 1.6rem;
 }
@@ -523,9 +541,39 @@ p {
   color: var(--text-dark);
 }
 
-/* =========================================================================
-   FORMULARIO DE TURNOS Y CONSULTAS
-   ========================================================================= */
+.cert-badge {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  background: var(--white);
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-primary);
+  box-shadow: 0 6px 18px rgba(214, 51, 108, 0.05);
+}
+
+.cert-badge span {
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.cert-badge strong {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+}
+
+.cert-badge small {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+/* FORMULARIO DE TURNOS Y CONSULTAS */
 .booking {
   padding: 100px 0;
   background: var(--bg-cream);
@@ -601,21 +649,19 @@ p {
   min-height: 1.2em;
 }
 
-@media (max-width: 900px) {
-  .booking-grid {
-    grid-template-columns: 1fr;
-    gap: 2.2rem;
-  }
+.location-card {
+  background: var(--bg-pink);
+  padding: 2.5rem;
+  border-radius: var(--radius-md);
 }
 
-@media (max-width: 600px) {
-  .form-row {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-  .booking-form {
-    padding: 1.75rem;
-  }
+.location-card p {
+  margin-bottom: 1rem;
+  font-size: 0.94rem;
+}
+
+.location-card strong {
+  color: var(--text-dark);
 }
 
 /* FAQ INTERACTIVO */
