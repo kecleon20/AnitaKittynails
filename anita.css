@@ -523,7 +523,9 @@ p {
   color: var(--text-dark);
 }
 
-/* FORMULARIO DE TURNOS Y CONSULTAS */
+/* =========================================================================
+   FORMULARIO DE TURNOS Y CONSULTAS
+   ========================================================================= */
 .booking {
   padding: 100px 0;
   background: var(--bg-cream);
@@ -599,19 +601,21 @@ p {
   min-height: 1.2em;
 }
 
-.location-card {
-  background: var(--bg-pink);
-  padding: 2.5rem;
-  border-radius: var(--radius-md);
+@media (max-width: 900px) {
+  .booking-grid {
+    grid-template-columns: 1fr;
+    gap: 2.2rem;
+  }
 }
 
-.location-card p {
-  margin-bottom: 1rem;
-  font-size: 0.94rem;
-}
-
-.location-card strong {
-  color: var(--text-dark);
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .booking-form {
+    padding: 1.75rem;
+  }
 }
 
 /* FAQ INTERACTIVO */
