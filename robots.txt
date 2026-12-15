@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thiagochevallet.github.io/anita-kittynails/sitemap.xml
+Sitemap: https://kecleon20.github.io/AnitaKittynails/sitemap.xml
